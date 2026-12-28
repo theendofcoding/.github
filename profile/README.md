@@ -10,9 +10,9 @@ AI made writing code the fast part of building software. Most teams still plan, 
 
 ## Your planning tool gets in the way? Build another one.
 
-That is one of the arguments of the new edition, which is on its way. So we tried it. **[Delivery Board](https://github.com/theendofcoding/delivery-board)** is a small planning tool on top of your issue tracker. One person and a coding agent built it in a few days. It is early: it works with GitHub today, and Jira and Linear are on the wishlist.
+That is one of the arguments of the new edition, which is on its way. So we tried it. **[Plankeeper](https://github.com/theendofcoding/plankeeper)** is a small planning tool on top of your issue tracker. One person and a coding agent built it in a few days. It is early: it works with GitHub today, and Jira and Linear are on the wishlist.
 
-<a href="https://github.com/theendofcoding/delivery-board"><img src="delivery-board.png" alt="The plan of a team in Delivery Board, with sample data: projects in priority order on a timeline, with what is late, what grew, and what is blocked" width="100%"></a>
+<a href="https://github.com/theendofcoding/plankeeper"><img src="plankeeper.png" alt="The plan of a team in Plankeeper, with sample data: projects in priority order on a timeline, with what is late, what grew, and what is blocked" width="100%"></a>
 
 It shows whether everything fits, who does what, and which project needs a conversation this week. No story points, no estimates in hours, no logged time.
 
