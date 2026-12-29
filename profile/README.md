@@ -4,19 +4,21 @@
 
 AI made writing code the fast part of building software. Most teams still plan, estimate, and meet as if it were the slow part.
 
-**The End of Coding** is a field manual for the people who decide how software teams work: CTOs, directors, engineering managers, and founders. It covers what to drop, what to keep, and what to build instead.
+**The End of Coding** is a field manual for the people who decide how software teams work: CTOs, directors, engineering managers, and founders. It covers what to drop, what to keep, and what to build instead. The full book is free.
 
-**[Read a free sample](https://theendofcoding.com/sample)** &nbsp;·&nbsp; **[Get the current edition](https://theendofcoding.com)** &nbsp;·&nbsp; **[Read the essays](https://theendofcoding.com/blog)**
+**[Read it online](https://theendofcoding.com/book)** &nbsp;·&nbsp; **[Download the PDF or EPUB](https://theendofcoding.com/download)** &nbsp;·&nbsp; **[Read the essays](https://theendofcoding.com/blog)**
 
 ## Your planning tool gets in the way? Build another one.
 
-That is one of the arguments of the new edition, which is on its way. So we tried it. **[Plankeeper](https://github.com/theendofcoding/plankeeper)** is a small planning tool on top of your issue tracker. One person and a coding agent built it in a few days. It is early: it works with GitHub today, and Jira and Linear are on the wishlist.
+That is one of the arguments of the book. So we tried it. **[Plankeeper](https://github.com/theendofcoding/plankeeper)** is a small planning tool on top of your issue tracker. One person and a coding agent built it in a few days. It is early: it works with GitHub today, and Jira and Linear are on the wishlist.
 
-<a href="https://github.com/theendofcoding/plankeeper"><img src="plankeeper.png" alt="The plan of a team in Plankeeper, with sample data: projects in priority order on a timeline, with what is late, what grew, and what is blocked" width="100%"></a>
+<a href="https://theendofcoding.com/plankeeper/demo"><img src="plankeeper.png" alt="The plan of a team in Plankeeper, with sample data: projects in priority order on a timeline, with what is late, what grew, and what is blocked" width="100%"></a>
 
 It shows whether everything fits, who does what, and which project needs a conversation this week. No story points, no estimates in hours, no logged time.
 
 It is free and open source. Copy it, and change it until it fits how your team works.
+
+**[Try the demo](https://theendofcoding.com/plankeeper/demo)** &nbsp;·&nbsp; **[Why it exists](https://theendofcoding.com/plankeeper)** &nbsp;·&nbsp; **[Get the code](https://github.com/theendofcoding/plankeeper)**
 
 ## Start with an essay
 
