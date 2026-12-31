@@ -4,7 +4,7 @@
 
 AI made writing code the fast part of building software. Most teams still plan, estimate, and meet as if it were the slow part.
 
-**The End of Coding** is a field manual for the people who decide how software teams work: CTOs, directors, engineering managers, and founders. It covers what to drop, what to keep, and what to build instead. The full book is free.
+**[The End of Coding](https://theendofcoding.com)** is a field manual for the people who decide how software teams work: CTOs, directors, engineering managers, and founders. It covers what to drop, what to keep, and what to build instead. The full book is free.
 
 **[Read it online](https://theendofcoding.com/book)** &nbsp;·&nbsp; **[Download the PDF or EPUB](https://theendofcoding.com/download)** &nbsp;·&nbsp; **[Read the essays](https://theendofcoding.com/blog)**
 
